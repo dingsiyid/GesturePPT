@@ -1,0 +1,9 @@
+opencv-python==4.10.0.84
+numpy==1.26.4
+PyQt5==5.15.11
+cvzone==1.6.1
+mediapipe==0.10.9
+python-pptx==0.6.23
+Pillow==10.3.0
+pywin32==306
+pdf2image==1.16.3
